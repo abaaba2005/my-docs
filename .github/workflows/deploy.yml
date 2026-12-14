@@ -1,11 +1,11 @@
 name: Deploy MkDocs to GitHub Pages
 on:
   push:
-    branches:
-      - main
+    branches: [ main ]
     paths:
       - 'docs/**'
       - 'mkdocs.yml'
+
 jobs:
   deploy:
     runs-on: ubuntu‑latest
